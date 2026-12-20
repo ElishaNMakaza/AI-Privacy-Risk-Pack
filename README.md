@@ -70,7 +70,7 @@ Dollar bands suit a mid-sized organisation. Adjust them to your size and risk ap
 - OAIC, *Guidance on privacy and the use of commercially available AI products* (October 2024)
 - Attorney-General's Department, *Privacy Amendment (Personal Data Protection) Bill 2026* exposure draft (August 2026). This is a draft only and may change before it is introduced
 - ISO/IEC 42001:2023 and ISO/IEC 27001:2022
-- See also the [AI governance control mapping](https://github.com/ElishaNMakaza/ai-governance-control-mapping) and the [AI acceptable use policy toolkit](https://github.com/ElishaNMakaza/ai-acceptable-use-policy-toolkit)
+- See also the [ITGC & ISO 27001 Audit Toolkit](https://github.com/ElishaNMakaza/itgc-iso27001-audit-toolkit). An AI governance control mapping and an AI acceptable use policy toolkit are coming soon on [my GitHub profile](https://github.com/ElishaNMakaza).
 
 ## Important notes
 
